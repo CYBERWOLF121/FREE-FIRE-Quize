@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free Fire Quiz - Login</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Free Fire Quiz</h1>
+      <div id="live-winners" class="live">Live winners: <span id="live-count">0</span></div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Create Account</h2>
+        <form id="create-form">
+          <input id="c-username" placeholder="Username" required />
+          <input id="c-uid" placeholder="UID" required />
+          <input id="c-password" placeholder="Password" type="password" required />
+          <input id="c-key" placeholder="Enter quiz key" required />
+          <button type="submit">Create Account</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Login</h2>
+        <form id="login-form">
+          <input id="l-uid" placeholder="UID" required />
+          <input id="l-password" placeholder="Password" type="password" required />
+          <input id="l-key" placeholder="Enter quiz key" required />
+          <button type="submit">Login to Quiz</button>
+        </form>
+      </section>
+
+      <div class="note">Get the quiz key from the admin or call /api/key</div>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

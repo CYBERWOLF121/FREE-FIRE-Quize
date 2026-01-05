@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free Fire Quiz</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container quiz-container">
+    <header>
+      <h1>Free Fire Quiz</h1>
+      <div id="live-winners-top" class="live">Winners: <span id="live-count-top">0</span></div>
+    </header>
+
+    <main>
+      <div class="status">
+        <div>Player: <span id="player-name"></span></div>
+        <div>UID: <span id="player-uid"></span></div>
+        <div>Time left: <span id="timer">02:00</span></div>
+      </div>
+
+      <div id="quiz-slides" class="slides"></div>
+
+      <div class="result" id="result" style="display:none">
+        <h2 id="result-title"></h2>
+        <div id="final-score"></div>
+        <button id="redeem-btn" style="display:none">Redeem Prize</button>
+        <div id="redeem-area" style="display:none">
+          <div id="redeem-code"></div>
+          <button id="copy-code">Copy Code</button>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="/quiz.js"></script>
+</body>
+</html>

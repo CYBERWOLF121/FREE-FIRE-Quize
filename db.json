@@ -1,0 +1,19 @@
+{
+  "accounts": [
+    {
+      "username": "max",
+      "uid": "1234",
+      "password": "1234567"
+    },
+    {
+      "username": "max",
+      "uid": "1234567",
+      "password": "1234"
+    }
+  ],
+  "banned": [
+    "1234567"
+  ],
+  "winners": [],
+  "key": "FFg2026"
+}
